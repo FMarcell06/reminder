@@ -6,6 +6,9 @@ import { MyHeader } from './components/MyHeader'
 import { PersList } from './components/PersList'
 import { persons } from './data'
 
+import 'bootstrap/dist/css/bootstrap.min.css';
+import { Counter } from './components/Counter'
+
 function App() {
   const [pers, setPers] = useState(persons)
 
@@ -15,7 +18,7 @@ function App() {
         <div className='container-fluid'>
         <div className="main">
           <MyHeader />
-
+          <Counter pers={pers} setPers={setPers}/>
           {pers.length!=0 && <PersList pers={pers} setPers={setPers} />}
         </div>
       
