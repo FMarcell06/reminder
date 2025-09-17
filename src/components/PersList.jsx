@@ -28,24 +28,25 @@ export const PersList = ({ pers, setPers }) => {
   };
   return (
     <div
-      className="row mt-2 p-5 content"
+      className=" mt-2 p-5 content"
       style={{
         display: "flex",
         alignItems: "center",
         justifyContent: "center",
-        height: "80vh",
         flexWrap: "wrap",
-        gap: "5px"
+        gap: "10px",
+        maxWidth:"1500px",
+        margin:"auto"
       }}
     >
       {pers.map((obj) => (
-        <AnimatePresence>
-        {obj? <motion.div animate={{ rotate: 360 }} key={obj.id} style={{ width: "350px" }} exit={{ opacity: 0 }}>
+        <AnimatePresence key={obj.id}>
+        {obj? <motion.div animate={{ rotate: 360 }} style={{ width: "300px"}}>
           <Card>
-            <CardImg alt={obj.name} src={obj.image} style={{padding:"10px"}} onClick={()=>toggle(obj.image,obj.name)} top width="100%" />
+            <CardImg alt={obj.name} src={obj.image} style={{padding:"10px", width:"300px"}} onClick={()=>toggle(obj.image,obj.name)} top width="100%" />
             <CardBody>
               <CardTitle tag="h5">{obj.name}</CardTitle>
-              <Button onClick={() => handleDelete(obj.id)}>Button</Button>
+              <Button onClick={() => handleDelete(obj.id)}>Delete</Button>
             </CardBody>
           </Card>
         </motion.div> : null}

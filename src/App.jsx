@@ -14,16 +14,12 @@ function App() {
 
 
   return (
-    <>
-        <div className='container-fluid'>
-        <div className="main">
+        <div className='app'>
           <MyHeader />
           <Counter pers={pers} setPers={setPers}/>
           {pers.length!=0 && <PersList pers={pers} setPers={setPers} />}
         </div>
-      
-    </div>
-    </>
+
   )
 }
 
