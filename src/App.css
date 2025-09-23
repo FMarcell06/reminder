@@ -4,6 +4,8 @@
   font-family: sans-serif
 }
 
+
+
 .app{
   display: flex;
   background: #3F5EFB;
@@ -15,7 +17,7 @@ flex-direction: column;
 }
 
 img{
-  height: 250px;
+  height: 200px;
   background-position: center;
   object-fit: cover;
 }

@@ -28,7 +28,7 @@ export const PersList = ({ pers, setPers }) => {
   };
   return (
     <div
-      className=" mt-2 p-5 content"
+      className=" mt-2 p-1 content"
       style={{
         display: "flex",
         alignItems: "center",
@@ -41,7 +41,7 @@ export const PersList = ({ pers, setPers }) => {
     >
       {pers.map((obj) => (
         <AnimatePresence key={obj.id}>
-        {obj? <motion.div animate={{ rotate: 360 }} style={{ width: "300px"}}>
+        {obj? <motion.div animate={{ rotate: 360 }} style={{ width: "300px", hight:"200px"}}>
           <Card>
             <CardImg alt={obj.name} src={obj.image} style={{padding:"10px", width:"300px"}} onClick={()=>toggle(obj.image,obj.name)} top width="100%" />
             <CardBody>
